@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cities Screen -->
+    <string name="cities_management">城市管理</string>
+    <string name="back">返回</string>
+    <string name="add_city">新增城市</string>
+    <string name="close_error">關閉錯誤</string>
+    
+    <!-- Temperature Units -->
+    <string name="temperature_units">溫度單位</string>
+    <string name="celsius">°C</string>
+    <string name="fahrenheit">°F</string>
+    
+    <!-- City Card -->
+    <string name="default_city">預設城市</string>
+    <string name="set_as_default">設為預設</string>
+    <string name="remove_city">刪除城市</string>
+    
+    <!-- Empty State -->
+    <string name="no_cities_added">尚未新增任何城市</string>
+    <string name="add_city_from_top_right">請從右上角新增城市</string>
+    
+    <!-- Search Dialog -->
+    <string name="search_city">搜尋城市</string>
+    <string name="city_name">城市名稱</string>
+    <string name="loading_cities_list">正在載入城市列表...</string>
+    <string name="no_matching_cities">找不到匹配的城市</string>
+    <string name="cancel">取消</string>
+    <string name="latitude_longitude">緯度: %1$s, 經度: %2$s</string>
+    
+    <!-- Error Messages -->
+    <string name="error_adding_city">添加城市時發生錯誤</string>
+    <string name="error_removing_city">移除城市時發生錯誤</string>
+    <string name="error_setting_default_city">設定預設城市時發生錯誤</string>
+    <string name="error_setting_units">設定單位時發生錯誤</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_add_city">新增城市</string>
+    <string name="cd_remove_city">刪除城市</string>
+    <string name="cd_close_error">關閉錯誤</string>
+    <string name="cd_default_city">預設城市</string>
+</resources>

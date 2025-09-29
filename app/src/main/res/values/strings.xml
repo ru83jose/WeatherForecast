@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Weather Forecast</string>
+    
+    <!-- Main App -->
+    <string name="weather_forecast">Weather</string>
+    <string name="loading_cities">正在載入城市列表...</string>
+    <string name="loading_weather">載入天氣中...</string>
+    <string name="loading_fail">載入失敗</string>
+    <string name="complete">完成</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+
+    <!-- Settings -->
+    <string name="settings">設定</string>
+    <string name="time_period">時間週期</string>
+    <string name="temperature_units">溫度單位</string>
+    <string name="today">今日</string>
+    <string name="week">本週</string>
+    <string name="celsius">°C</string>
+    <string name="fahrenheit">°F</string>
+
+    <!-- Weather Details -->
+    <string name="feels_like">體感</string>
+    <string name="humidity">濕度</string>
+    <string name="wind_speed">風速</string>
+    <string name="pressure">氣壓</string>
+    
+    <!-- Weather Card -->
+    <string name="today_weather">今日</string>
+    <string name="week_weather">本週</string>
+    
+    <!-- Content Descriptions -->
+    <string name="settings_menu">設定選單</string>
+    <string name="back">返回</string>
+    <string name="close">關閉</string>
+    <string name="search">搜尋</string>
+    <string name="remove_city">移除城市</string>
+    <string name="set_default_city">設為預設城市</string>
+    <string name="weather_icon">天氣圖示</string>
+    <string name="temperature">溫度</string>
+    <string name="humidity_icon">濕度圖示</string>
+    <string name="wind_icon">風速圖示</string>
+    <string name="pressure_icon">氣壓圖示</string>
+    
+    <!-- City Management -->
+    <string name="manage_cities">管理城市</string>
+    <string name="city_management">城市管理</string>
+    <string name="add_new_city">新增城市</string>
+    <string name="search_city">搜尋城市</string>
+    <string name="no_cities_found">找不到城市</string>
+    <string name="searching_city">搜尋城市中...</string>
+    <string name="city_added">城市已新增</string>
+    <string name="city_removed">城市已移除</string>
+    <string name="confirm_remove_city">確定要移除這個城市嗎？</string>
+    <string name="current_no_city">目前沒有新增城市</string>
+</resources>

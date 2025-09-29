@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Today Screen -->
+    <string name="today_weather">今日天氣</string>
+    <string name="cities_management">城市管理</string>
+    <string name="loading_weather_data_failed">載入天氣資料失敗</string>
+    <string name="feels_like">體感</string>
+    <string name="detailed_info">詳細資訊</string>
+    <string name="humidity">濕度</string>
+    <string name="wind_speed">風速</string>
+    <string name="pressure">氣壓</string>
+    <string name="uv_index">紫外線</string>
+    <string name="today_timeline">今日時間軸</string>
+    <string name="retry">重試</string>
+    
+    <!-- Week Screen -->
+    <string name="weekly_forecast">一週預報</string>
+    <string name="loading_weekly_forecast_failed">載入一週預報失敗</string>
+    <string name="precipitation_probability">降雨機率</string>
+    
+    <!-- Weather Details -->
+    <string name="high">H</string>
+    <string name="low">L</string>
+    <string name="not_available">N/A</string>
+    <string name="feels_like_format">體感 %1$s</string>
+    <string name="high_temp_format">H %1$s</string>
+    <string name="low_temp_format">L %1$s</string>
+    
+    <!-- Common -->
+    <string name="loading">載入中...</string>
+    <string name="error">錯誤</string>
+</resources>
